@@ -8,7 +8,7 @@ An application to manage bank accounts.
 
 ## Installation
 
-The program requires .NET 9.
+The program requires .NET 10.
 
 ## Screenshots
 
